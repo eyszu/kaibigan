@@ -1,6 +1,6 @@
 # Kaibigan
 
-A small social app built on MAPJS Stack: [Mortred](https://github.com/eyszu/mortred) (REST API, Bun) and [Abyssal](https://github.com/eyszu/abyssal) (front end), with PostgreSQL.
+A small social app built on JAMP Stack: JavaScript, [Abyssal](https://github.com/eyszu/abyssal) (front end) and [Mortred](https://github.com/eyszu/mortred) (REST API, Bun), and PostgreSQL.
 
 Features: sign up with email + password, email verification, log in/out, profiles with avatar and bio, people search, friend requests (send, accept, cancel, unfriend), posts with an optional photo and a **Friends / Public** audience, a cursor-paged feed, likes, comments.
 
@@ -55,5 +55,5 @@ Lists return `{ data, nextCursor }`; pass `?before=<nextCursor>&limit=10`. Error
 - Not included: chat, notifications, post editing, password reset, real SMTP testing.
 
 ---
+<img width="1672" height="941" alt="JAMP STACK Tech Poster" src="https://github.com/user-attachments/assets/66210843-3de4-4d73-99fc-cd8ebea87fb3" />
 
-<img width="1672" height="941" alt="MAPJS Stack" src="https://github.com/user-attachments/assets/722b8367-3589-447e-9709-db5a23a703f5" />
