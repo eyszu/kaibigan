@@ -1,0 +1,17 @@
+{
+  "name": "kaibigan",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun src/server.js",
+    "dev": "NODE_ENV=development bun --watch src/server.js",
+    "migrate": "bun src/migrate.js up",
+    "migrate:status": "bun src/migrate.js status",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "mortred": "^1.0.0",
+    "nodemailer": "^10.6.6"
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaibigan</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app" a-cloak>
+    <header class="top">
+      <a class="logo" href="/">kaibigan</a>
+      <form class="search" a-if="session" @submit.prevent="search()" role="search">
+        <input type="search" placeholder="Search people" aria-label="Search people" a-model="q" maxlength="60">
+      </form>
+      <nav a-if="session" aria-label="Main">
+        <a href="/" :class="{ on: path === '/' }">Home</a>
+        <a href="/friends" :class="{ on: path === '/friends' }">Friends</a>
+        <a :href="'/u/' + session.id" :class="{ on: path === '/u/' + session.id }">{{ session.name.split(' ')[0] }}</a>
+        <button type="button" class="link" @click="logout()">Log out</button>
+      </nav>
+    </header>
+    <div class="banner" a-if="session && !session.verified" role="status">
+      Verify your email to post, comment and add friends. We sent a link to <b>{{ session.email }}</b>.
+      <button type="button" class="link" :disabled="sending" @click="resend()">Resend link</button>
+      <span>{{ notice }}</span>
+    </div>
+    <main><router-view></router-view></main>
+  </div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
