@@ -47,13 +47,13 @@ Lists return `{ data, nextCursor }`; pass `?before=<nextCursor>&limit=10`. Error
 
 `public/abyssal.js` has one addition, the **Router** section: `router(routes, { guard, title })`, a `<router-view>` element, same-origin `<a href>` links handled without reload, back/forward, redirects from `guard`, and `ctx.router` inside components. Nothing else was changed. The server returns `index.html` for every non-API page.
 
----
-
-<img width="1672" height="941" alt="MAPJS Stack" src="https://github.com/user-attachments/assets/722b8367-3589-447e-9709-db5a23a703f5" />
-
 ## Notes
 
 - Abyssal compiles template expressions with `new Function`, so the page CSP needs `'unsafe-eval'` (set in `src/app.js`).
 - Rate limits use Mortred's in-memory store, so they are **per process**; with `WORKERS>1` each worker counts separately.
 - Behind nginx: set `TRUST_PROXY=loopback`, pass `Host` and `X-Forwarded-*`, and use an https `BASE_URL`.
 - Not included: chat, notifications, post editing, password reset, real SMTP testing.
+
+---
+
+<img width="1672" height="941" alt="MAPJS Stack" src="https://github.com/user-attachments/assets/722b8367-3589-447e-9709-db5a23a703f5" />
