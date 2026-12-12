@@ -1,6 +1,6 @@
 # Kaibigan
 
-A small social app built on [Mortred](https://github.com/eyszu/mortred) (REST API, Bun) and [Abyssal](https://github.com/eyszu/abyssal) (front end), with PostgreSQL.
+A small social app built on MAPJS Stack: [Mortred](https://github.com/eyszu/mortred) (REST API, Bun) and [Abyssal](https://github.com/eyszu/abyssal) (front end), with PostgreSQL.
 
 Features: sign up with email + password, email verification, log in/out, profiles with avatar and bio, people search, friend requests (send, accept, cancel, unfriend), posts with an optional photo and a **Friends / Public** audience, a cursor-paged feed, likes, comments.
 
